@@ -6,6 +6,8 @@ PRIORITIES = {"low", "med", "high"}
 class Task(TypedDict):
     id: int
     title: str
+    amount: float          # ← добавили
+    email: str             # ← добавили
     priority: str
     tags: Optional[list[str]]
     status: str
